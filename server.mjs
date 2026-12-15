@@ -26,7 +26,7 @@ app.use("/movies", moviesRouter);
 app.use("/users", userRouter);
 
 // NOT FOUND
-app.use(() => {
+app.use((req, res) => {
   res.status(404);
   res.send("<h1>NOT FOUND 404</h1>");
 });
